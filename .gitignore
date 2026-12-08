@@ -1,0 +1,7 @@
+.idea/
+.venv/
+.work-hw6/
+__pycache__/
+.pytest_cache/
+/artifacts/
+/hw6.zip
